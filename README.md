@@ -1,4 +1,4 @@
-# AKF
+# MAKF-Modified Adaptive Kalman Filter
 
 Modular Python experiments for adaptive Kalman filtering and motion-state estimation.
 
